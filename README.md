@@ -25,7 +25,7 @@
 <img src="https://skillicons.dev/icons?i=azure,aws,openshift" />
 
 #### 🔧 Automation & DevOps  
-<img src="https://skillicons.dev/icons?i=githubactions,podman,terraform,docker,kubernetes,linux,ansible,bash,git,powershell" />
+<img src="https://skillicons.dev/icons?i=githubactions,terraform,docker,kubernetes,linux,ansible,bash,git,powershell" />
 
 ---
 
