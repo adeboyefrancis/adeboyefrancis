@@ -22,10 +22,10 @@
 ## ⚡ Tech Stack  
 
 #### ☁️ Cloud & Infrastructure  
-<img src="https://skillicons.dev/icons?i=azure,aws,terraform,docker,kubernetes,linux,windows" />
+<img src="https://skillicons.dev/icons?i=azure,aws,openshift" />
 
 #### 🔧 Automation & DevOps  
-<img src="https://skillicons.dev/icons?i=githubactions,jenkins,ansible,python,bash,git,powershell" />
+<img src="https://skillicons.dev/icons?i=githubactions,podman,terraform,docker,kubernetes,linux,ansible,bash,git,powershell" />
 
 ---
 
